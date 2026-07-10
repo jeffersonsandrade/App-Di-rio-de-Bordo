@@ -1,0 +1,6 @@
+{
+  "name": "Controle de Bordo",
+  "description": "Sistema responsivo para controle de bordo de carro, kilometragem, destinos e relatórios automáticos de consumo de combustível com salvamento em planilha do Google Sheets, com exportação para Excel e PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
